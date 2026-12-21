@@ -1,0 +1,25 @@
+flora 0.3;
+// Complex routing example: 2-port feed tee, 3-port premixer tee, recycle, and split.
+process "Multi-Mixer & Recycle" {
+  source A(label="Feed A"); pump P1(flow=1 mL/min);
+  source B(label="Feed B"); pump P2(flow=1 mL/min);
+  source C(label="Solvent"); pump P3(flow=1 mL/min);
+  mixer M1(inputs=3, label="Premixer");
+  mixer M2(label="Feed Tee");
+  coil R1(volume=5 mL, label="Coil 1");
+  heater H(temp=80 °C);
+  packed_bed R2(volume=4 mL, catalyst="Pd/C", label="Packed Bed");
+  bpr BR(pressure=6 bar);
+  splitter S(ratio="3:1");
+  collector Z(label="Product");
+  pump PR(flow=1 mL/min, label="Recycle Pump");
+
+  A -> P1 -> M1.in1;
+  B -> P2 -> M1.in2;
+  PR -> M1.in3 (recycle=true);
+  M1 -> R1 -> M2;
+  C -> P3 -> M2;
+  M2 -> H -> R2 -> BR -> S;
+  S.out1 -> Z;
+  S.out2 -> PR;
+}

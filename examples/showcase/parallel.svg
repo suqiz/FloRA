@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="428" viewBox="-24 -68 952 428" role="img" aria-label="并联反应与在线检测" data-generator="FloRA 0.3">
+<title>并联反应与在线检测</title>
+<desc>FloRA 0.3 process schematic. Visual reference: ITC ChemDraw Templates, Richard Ingham and Benjamin Deadman (2014), CC BY 4.0. No template files or artwork copied.</desc>
+<rect x="-24" y="-68" width="952" height="428" fill="#fff"/>
+<defs><marker id="arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#315b78"/></marker><marker id="signal-arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#6954a7"/></marker></defs>
+<g font-family="Inter, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<rect x="0" y="-48" width="4" height="24" rx="2" fill="#008576"/>
+<text x="15" y="-29" font-size="21" font-weight="700" text-anchor="start" fill="#172f46">并联反应与在线检测</text>
+<path d="M0 -11H904" stroke="#dce5ed"/>
+<path d="M840 -36h30" stroke="#315b78" stroke-width="2"/>
+<text x="878" y="-32" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">物料</text>
+<rect class="zone" x="308.08" y="16" width="135.84" height="151" rx="9" fill="#fff9f0" stroke="#db9358" stroke-width="1.25" stroke-dasharray="6 4"/>
+<rect class="zone" x="308.08" y="184" width="135.84" height="151" rx="9" fill="#fff9f0" stroke="#db9358" stroke-width="1.25" stroke-dasharray="6 4"/>
+<g id="stream-s1"><title>s1: F.out → S.in</title><path d="M 104 176 L 216 176" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 104 176 L 216 176" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s2"><title>s2: S.out1 → A.in</title><path d="M 216 176 L 216 94 Q 216 88 222 88 L 328 88" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 216 176 L 216 94 Q 216 88 222 88 L 328 88" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s3"><title>s3: A.out → M.in1</title><path d="M 424 88 L 530 88 Q 536 88 536 94 L 536 176" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 424 88 L 530 88 Q 536 88 536 94 L 536 176" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s4"><title>s4: S.out2 → B.in</title><path d="M 216 176 L 216 250 Q 216 256 222 256 L 328 256" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 216 176 L 216 250 Q 216 256 222 256 L 328 256" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s5"><title>s5: B.out → M.in2</title><path d="M 424 256 L 530 256 Q 536 256 536 250 L 536 176" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 424 256 L 530 256 Q 536 256 536 250 L 536 176" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s6"><title>s6: M.out → IR.in</title><path d="M 536 176 L 648 176" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 536 176 L 648 176" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s7"><title>s7: IR.out → Z.in</title><path d="M 744 176 L 800 176" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 744 176 L 800 176" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<rect x="318.64" y="21" width="114.72" height="24" rx="12" fill="#fff1e5"/><text x="376" y="37" font-size="12" font-weight="600" text-anchor="middle" fill="#994510">温区甲 · 25 °C</text>
+<rect x="318.64" y="189" width="114.72" height="24" rx="12" fill="#fff1e5"/><text x="376" y="205" font-size="12" font-weight="600" text-anchor="middle" fill="#994510">温区乙 · 40 °C</text>
+<g id="equipment-F" data-kind="syringe_feed"><title>F: 注射进料</title>
+<g transform="translate(56 176)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-38 -17H-30V17H-38Z" fill="#d8dcde"/>
+      <path d="M-30 0H-16M-38 0H-30" stroke-width="1.9"/>
+      <rect x="-16" y="-13" width="44" height="26" rx="1" fill="#fff"/>
+      <rect x="-13" y="-10" width="37" height="20" fill="#e0edf3" stroke="none"/>
+      <path d="M-16 -16V16M-12 -7V7 M-1 -12V-6 M8 -12V-6 M17 -12V-6"/>
+      <path d="M28 -5L34 -2V2L28 5Z" fill="#d6d9dc"/>
+      <path d="M34 0H48"/>
+      <path d="M-25 24H28" stroke="#9ca0a3"/>
+    </g>
+<text x="56" y="226" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">注射进料</text>
+<text x="56" y="242" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">2 mL/min</text>
+</g>
+<g id="equipment-S" data-kind="splitter"><title>S: 分流</title>
+<circle cx="216" cy="176" r="3.4" fill="#315b78"/>
+<text x="228" y="226" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">分流</text>
+<text x="228" y="242" font-size="12" font-weight="400" text-anchor="start" fill="#50677c">1:1</text>
+</g>
+<g id="equipment-A" data-kind="coil"><title>A: 盘管 A</title>
+<g transform="translate(376 88)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-35" y="-26" width="70" height="52" rx="4" fill="#f5f6f7" stroke="#a7aaad" stroke-width="1.1"/>
+      <rect x="-30" y="-21" width="60" height="42" rx="3" fill="#fff"/>
+      <path d="M-48 0H-25V-10A5 5 0 0 1 -15 -10V10A5 5 0 0 0 -5 10V-10A5 5 0 0 1 5 -10V10A5 5 0 0 0 15 10V-10A5 5 0 0 1 25 -10V0H48" stroke-width="1.9"/>
+      <path d="M-12 31Q-8 26 -4 31T4 31T12 31" stroke="#858c91" stroke-width="1"/>
+    </g>
+<text x="376" y="138" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">盘管 A</text>
+<text x="376" y="154" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">4 mL</text>
+</g>
+<g id="equipment-B" data-kind="coil"><title>B: 盘管 B</title>
+<g transform="translate(376 256)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-35" y="-26" width="70" height="52" rx="4" fill="#f5f6f7" stroke="#a7aaad" stroke-width="1.1"/>
+      <rect x="-30" y="-21" width="60" height="42" rx="3" fill="#fff"/>
+      <path d="M-48 0H-25V-10A5 5 0 0 1 -15 -10V10A5 5 0 0 0 -5 10V-10A5 5 0 0 1 5 -10V10A5 5 0 0 0 15 10V-10A5 5 0 0 1 25 -10V0H48" stroke-width="1.9"/>
+      <path d="M-12 31Q-8 26 -4 31T4 31T12 31" stroke="#858c91" stroke-width="1"/>
+    </g>
+<text x="376" y="306" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">盘管 B</text>
+<text x="376" y="322" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">4 mL</text>
+</g>
+<g id="equipment-M" data-kind="mixer"><title>M: 汇流</title>
+<circle cx="536" cy="176" r="3.4" fill="#315b78"/>
+<text x="548" y="226" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">汇流</text>
+</g>
+<g id="equipment-IR" data-kind="flowir"><title>IR: 红外检测</title>
+<g transform="translate(696 176)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-48 0H-27M27 0H48"/>
+      <rect x="-27" y="-22" width="54" height="44" rx="3" fill="#f2f3f4"/>
+      <rect x="-19" y="-15" width="38" height="23" rx="1" fill="#fff"/>
+      <path d="M-15 -4H-9L-6 -11L-2 5L3 -8L7 1L12 -4H15" stroke="#566a75" stroke-width="1.3"/>
+      <path d="M-16 15H-4M4 15H16" stroke="#91979b" stroke-width="2"/>
+    </g>
+<text x="696" y="226" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">红外检测</text>
+</g>
+<g id="equipment-Z" data-kind="collector"><title>Z: 收集瓶</title>
+<g transform="translate(848 176)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-19 -15 V25 Q-19 30 -12 30 H12 Q19 30 19 25 V-15" fill="#fff"/>
+      <path d="M-16 8 Q0 13 16 8 V25 Q16 27 11 27 H-11 Q-16 27 -16 25Z" fill="#dcebf2" stroke="none"/>
+      <path d="M-16 8Q0 13 16 8" stroke="#91b4c4" stroke-width="1"/>
+      <path d="M-24 -15H24" stroke-width="1.7"/>
+      <path d="M-48 0H-32V-35Q-32 -40 -27 -40H-5Q0 -40 0 -35V-6" stroke-width="1.7"/>
+    </g>
+<text x="848" y="226" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">收集瓶</text>
+</g>
+</g>
+</svg>

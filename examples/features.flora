@@ -1,0 +1,23 @@
+flora 0.3;
+
+process "Three feeds, split and recycle" {
+  source A; pump PA(flow=1 mL/min);
+  source B; pump PB(flow=0.5 mL/min);
+  source C; pump PC(flow=0.5 mL/min);
+  mixer M(inputs=4);
+  packed_bed R(volume=4 mL, catalyst="Pd/C", temp=40 °C);
+  splitter S(ratio="4:1");
+  collector Product;
+  pump PR(flow=0.5 mL/min, label="recycle pump");
+
+  A -> PA -> M.in1;
+  B -> PB -> M.in2;
+  C -> PC -> M.in3;
+  M -> R -> S;
+  S.out1 -> Product;
+  S.out2 -> PR;
+  PR -> M.in4 (recycle=true);
+
+  probe ir IR1 on R;
+  align column A, B, C;
+}

@@ -1,0 +1,25 @@
+flora 0.3;
+include "lib/feeds.flora";
+
+let q = 0.5 mL/min;
+
+process "Continuous Nitration" (solvent_bp=80 °C) {
+  use Feed A(reagent="HNO3", rate=q, conc=2 M);
+  use Feed B(reagent="Toluene", rate=q);
+  mixer M;
+
+  zone Heat(temp=90 °C) {
+    coil C1(volume=10 mL, label="Reaction Coil");
+  }
+  bpr BR(pressure=7 bar);
+  collector Col(label="Product");
+
+  A -> M;
+  B -> M;
+  M -> C1;
+  s_out: C1 -> BR (label="Crude Product");
+  BR -> Col;
+
+  probe pressure PT1 on M;
+  PT1 ~> A.P (label="Interlock");
+}

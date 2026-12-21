@@ -1,0 +1,8 @@
+flora 0.3;
+// Reusable feed unit: reservoir + pump
+unit Feed(reagent, rate, conc = 1 M) {
+  source S(label=reagent, conc=conc);
+  pump P(flow=rate);
+  S -> P;
+  port out = P.out;
+}

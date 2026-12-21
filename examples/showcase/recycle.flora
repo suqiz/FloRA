@@ -1,0 +1,23 @@
+flora 0.3;
+process "三路进料与固定床回流" {
+  source A(label="原料液");
+  source B(label="助剂");
+  source C(label="溶剂");
+  pump PA(label="进料泵 A", flow=1 mL/min);
+  pump PB(label="进料泵 B", flow=0.5 mL/min);
+  pump PC(label="进料泵 C", flow=0.5 mL/min);
+  mixer M(label="混合点", inputs=4);
+  packed_bed R(label="固定床", temp=40 °C, volume=4 mL);
+  splitter S(label="分流", ratio="4:1");
+  pump PR(label="循环泵", flow=0.5 mL/min);
+  collector Z(label="产品收集");
+
+  A -> PA -> M;
+  B -> PB -> M;
+  C -> PC -> M;
+  M -> R -> S;
+  S.out1 -> Z;
+  S.out2 -> PR;
+  PR -> M (recycle=true);
+  probe ir IR on R;
+}

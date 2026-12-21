@@ -1,0 +1,21 @@
+flora 0.3;
+process "双路进料与压力联锁" {
+  source A(label="原料液", conc=0.2 M);
+  source B(label="稀释液");
+  pump PA(label="计量泵 A", flow=0.8 mL/min);
+  pump PB(label="计量泵 B", flow=0.4 mL/min);
+  mixer M(label="混合点");
+  zone 恒温区(temp=45 °C) {
+    coil C(label="反应盘管", volume=6 mL);
+  }
+  bpr BP(label="背压阀", pressure=4 bar);
+  collector Z(label="收集瓶");
+
+  A -> PA -> M;
+  B -> PB -> M;
+  M -> C;
+  outlet: C -> BP (label="反应液");
+  BP -> Z;
+  probe pressure PT on M;
+  PT ~> PA (label="压力联锁");
+}
