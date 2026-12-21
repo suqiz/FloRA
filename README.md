@@ -6,7 +6,6 @@ The same file gives you a CSV equipment list, a JSON model and a report with str
 
 [Quick start](#quick-start) · [Examples](#examples) · [Command line](#command-line) · [Python API](#python-api) · [Language reference](#language-reference) · [Checks and limits](#checks-and-limits)
 
-![Three feeds enter two mixers and a heated packed-bed line. A pump returns part of the outlet stream to the first mixer.](examples/complex.svg)
 
 [View the source](examples/complex.flora) · [Open the full-size SVG](examples/complex.svg)
 
