@@ -654,9 +654,9 @@ def test_publication_showcase(case):
     assert_orthogonal_paths(root)
     assert_junctions_connected(svg)
     labels = svg_texts(svg)
-    assert "物料" in labels
-    assert ("信号" in labels) == (case in {"feedback", "photo"})
-    assert ("回流" in labels) == (case in {"photo", "recycle"})
+    assert "Process" in labels
+    assert ("Signal" in labels) == (case in {"feedback", "photo"})
+    assert ("Recycle" in labels) == (case in {"photo", "recycle"})
     if case == "parallel":
         assert len(root.findall(f".//{SVG_NS}rect[@class='zone']")) == 2
     if case in {"photo", "recycle"}:
