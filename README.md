@@ -62,8 +62,6 @@ Each example pairs an editable source file with its rendered diagram. The labels
 | Pumped recycle | Three feeds and a return line meet at a four-input mixer | [Source](examples/showcase/recycle.flora) · [SVG](examples/showcase/recycle.svg) |
 | Photoreactor | A direct return and a feedback signal share one diagram | [Source](examples/showcase/photo.flora) · [SVG](examples/showcase/photo.svg) |
 
-![Photoreactor with a direct return below the process line and a flow feedback signal above it](examples/showcase/photo.png)
-
 ## Command line
 
 ```sh
