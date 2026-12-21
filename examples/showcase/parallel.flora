@@ -1,16 +1,16 @@
 flora 0.3;
-process "并联反应与在线检测" {
-  syringe_feed F(label="注射进料", flow=2 mL/min);
-  splitter S(label="分流", ratio="1:1");
-  zone 温区甲(temp=25 °C) {
-    coil A(label="盘管 A", volume=4 mL);
+process "Parallel Reactors with In-line Monitoring" {
+  syringe_feed F(label="Syringe Feed", flow=2 mL/min);
+  splitter S(label="Splitter", ratio="1:1");
+  zone Zone_A(temp=25 °C) {
+    coil A(label="Coil A", volume=4 mL);
   }
-  zone 温区乙(temp=40 °C) {
-    coil B(label="盘管 B", volume=4 mL);
+  zone Zone_B(temp=40 °C) {
+    coil B(label="Coil B", volume=4 mL);
   }
-  mixer M(label="汇流");
-  flowir IR(label="红外检测");
-  collector Z(label="收集瓶");
+  mixer M(label="Mixer");
+  flowir IR(label="IR Detector");
+  collector Z(label="Collection Flask");
 
   F -> S;
   S.out1 -> A -> M;

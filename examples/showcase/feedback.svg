@@ -1,33 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="423" viewBox="-24 -87 1064 423" role="img" aria-label="双路进料与压力联锁" data-generator="FloRA 0.3">
-<title>双路进料与压力联锁</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1336" height="423" viewBox="-24 -87 1336 423" role="img" aria-label="Dual Feed with Pressure Interlock" data-generator="FloRA 0.3">
+<title>Dual Feed with Pressure Interlock</title>
 <desc>FloRA 0.3 process schematic. Visual reference: ITC ChemDraw Templates, Richard Ingham and Benjamin Deadman (2014), CC BY 4.0. No template files or artwork copied.</desc>
-<rect x="-24" y="-87" width="1064" height="423" fill="#fff"/>
+<rect x="-24" y="-87" width="1336" height="423" fill="#fff"/>
 <defs><marker id="arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#315b78"/></marker><marker id="signal-arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#6954a7"/></marker></defs>
 <g font-family="Inter, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
 <rect x="0" y="-67" width="4" height="24" rx="2" fill="#008576"/>
-<text x="15" y="-48" font-size="21" font-weight="700" text-anchor="start" fill="#172f46">双路进料与压力联锁</text>
-<path d="M0 -30H1016" stroke="#dce5ed"/>
-<path d="M952 -55h30" stroke="#6954a7" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="990" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">信号</text>
-<path d="M866 -55h30" stroke="#315b78" stroke-width="2"/>
-<text x="904" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">物料</text>
-<rect class="zone" x="516.08" y="80" width="135.84" height="151" rx="9" fill="#fff9f0" stroke="#db9358" stroke-width="1.25" stroke-dasharray="6 4"/>
-<g id="stream-s1"><title>s1: A.out → PA.in</title><path d="M 104 72 L 168 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 104 72 L 168 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s2"><title>s2: PA.out → M.in1</title><path d="M 264 72 L 370 72 Q 376 72 376 78 L 376 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 264 72 L 370 72 Q 376 72 376 78 L 376 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g id="stream-s3"><title>s3: B.out → PB.in</title><path d="M 104 232 L 168 232" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 104 232 L 168 232" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s4"><title>s4: PB.out → M.in2</title><path d="M 264 232 L 370 232 Q 376 232 376 226 L 376 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 264 232 L 370 232 Q 376 232 376 226 L 376 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g id="stream-s5"><title>s5: M.out → C.in</title><path d="M 376 152 L 536 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 376 152 L 536 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-outlet"><title>outlet: C.out → BP.in</title><path d="M 632 152 L 752 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 632 152 L 752 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s6"><title>s6: BP.out → Z.in</title><path d="M 848 152 L 912 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 848 152 L 912 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g class="signal"><title>PT ~&gt; PA</title><path d="M 480 116 L 480 16 L 216 16 L 216 48" fill="none" stroke="#6954a7" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#signal-arrow)"/>
+<text x="15" y="-48" font-size="21" font-weight="700" text-anchor="start" fill="#172f46">Dual Feed with Pressure Interlock</text>
+<path d="M0 -30H1288" stroke="#dce5ed"/>
+<path d="M1206.96 -55h30" stroke="#6954a7" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1244.96" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">Signal</text>
+<path d="M1097.08 -55h30" stroke="#315b78" stroke-width="2"/>
+<text x="1135.08" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">Process</text>
+<rect class="zone" x="570" y="80" width="140" height="151" rx="9" fill="#fff9f0" stroke="#db9358" stroke-width="1.25" stroke-dasharray="6 4"/>
+<g id="stream-s1"><title>s1: A.out → PA.in</title><path d="M 112 72 L 200 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 112 72 L 200 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s2"><title>s2: PA.out → M.in1</title><path d="M 296 72 L 418 72 Q 424 72 424 78 L 424 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 296 72 L 418 72 Q 424 72 424 78 L 424 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s3"><title>s3: B.out → PB.in</title><path d="M 112 232 L 200 232" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 112 232 L 200 232" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s4"><title>s4: PB.out → M.in2</title><path d="M 296 232 L 418 232 Q 424 232 424 226 L 424 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 296 232 L 418 232 Q 424 232 424 226 L 424 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s5"><title>s5: M.out → C.in</title><path d="M 424 152 L 592 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 424 152 L 592 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-outlet"><title>outlet: C.out → BP.in</title><path d="M 688 152 L 944 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 688 152 L 944 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s6"><title>s6: BP.out → Z.in</title><path d="M 1040 152 L 1168 152" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 1040 152 L 1168 152" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g class="signal"><title>PT ~&gt; PA</title><path d="M 528 116 L 528 16 L 248 16 L 248 48" fill="none" stroke="#6954a7" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#signal-arrow)"/>
 </g>
-<text x="348" y="9" font-size="12" font-weight="400" text-anchor="middle" fill="#6954a7">压力联锁</text>
-<rect x="526.64" y="85" width="114.72" height="24" rx="12" fill="#fff1e5"/><text x="584" y="101" font-size="12" font-weight="600" text-anchor="middle" fill="#994510">恒温区 · 45 °C</text>
-<g id="probe-PT"><title>PT: pressure</title><path d="M480 152L480 128" stroke="#6954a7" stroke-width="1.4"/><circle cx="480" cy="152" r="3" fill="#6954a7"/><circle cx="480" cy="128" r="12" fill="#f6f4ff" stroke="#6954a7" stroke-width="1.5"/><text x="480" y="132" font-size="11" font-weight="600" text-anchor="middle" fill="#6954a7">P</text></g>
-<rect x="667.25" y="126" width="49.5" height="19" rx="9.5" fill="#fff" stroke="#dce5e9" stroke-width=".7"/><text x="692" y="139" font-size="10.5" font-weight="500" text-anchor="middle" fill="#50677c">反应液</text>
-<g id="equipment-A" data-kind="source"><title>A: 原料液</title>
-<g transform="translate(56 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<text x="388" y="9" font-size="12" font-weight="400" text-anchor="middle" fill="#6954a7">Pressure Interlock</text>
+<rect x="586.96" y="85" width="106.08" height="24" rx="12" fill="#fff1e5"/><text x="640" y="101" font-size="12" font-weight="600" text-anchor="middle" fill="#994510">Bath · 45 °C</text>
+<g id="probe-PT"><title>PT: pressure</title><path d="M528 152L528 128" stroke="#6954a7" stroke-width="1.4"/><circle cx="528" cy="152" r="3" fill="#6954a7"/><circle cx="528" cy="128" r="12" fill="#f6f4ff" stroke="#6954a7" stroke-width="1.5"/><text x="528" y="132" font-size="11" font-weight="600" text-anchor="middle" fill="#6954a7">P</text></g>
+<rect x="739.12" y="126" width="113.76" height="19" rx="9.5" fill="#fff" stroke="#dce5e9" stroke-width=".7"/><text x="796" y="139" font-size="10.5" font-weight="500" text-anchor="middle" fill="#50677c">Reactor Effluent</text>
+<g id="equipment-A" data-kind="source"><title>A: Feed Solution</title>
+<g transform="translate(64 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-22 -14 Q-22 -20 -15 -22 V-27 H15 V-22 Q22 -20 22 -14 V25 Q22 30 16 30 H-16 Q-22 30 -22 25Z" fill="#fff"/>
       <path d="M-19 6 Q0 1 19 6 V24 Q19 27 14 27 H-14 Q-19 27 -19 24Z" fill="#dcebf2" stroke="none"/>
       <path d="M-19 6 Q0 1 19 6" stroke="#91b4c4" stroke-width="1"/>
@@ -35,11 +35,11 @@
       <path d="M-12 -27V-21 M-6 -27V-21 M0 -27V-21 M6 -27V-21 M12 -27V-21" stroke="#7c8185" stroke-width=".8"/>
       <path d="M4 20 V-38 Q4 -42 8 -42 H34 Q40 -42 40 -36 V0 H48" stroke-width="1.7"/>
     </g>
-<text x="56" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">原料液</text>
-<text x="56" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.2 M</text>
+<text x="64" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Feed Solution</text>
+<text x="64" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.2 M</text>
 </g>
-<g id="equipment-B" data-kind="source"><title>B: 稀释液</title>
-<g transform="translate(56 232)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-B" data-kind="source"><title>B: Diluent</title>
+<g transform="translate(64 232)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-22 -14 Q-22 -20 -15 -22 V-27 H15 V-22 Q22 -20 22 -14 V25 Q22 30 16 30 H-16 Q-22 30 -22 25Z" fill="#fff"/>
       <path d="M-19 6 Q0 1 19 6 V24 Q19 27 14 27 H-14 Q-19 27 -19 24Z" fill="#dcebf2" stroke="none"/>
       <path d="M-19 6 Q0 1 19 6" stroke="#91b4c4" stroke-width="1"/>
@@ -47,62 +47,62 @@
       <path d="M-12 -27V-21 M-6 -27V-21 M0 -27V-21 M6 -27V-21 M12 -27V-21" stroke="#7c8185" stroke-width=".8"/>
       <path d="M4 20 V-38 Q4 -42 8 -42 H34 Q40 -42 40 -36 V0 H48" stroke-width="1.7"/>
     </g>
-<text x="56" y="282" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">稀释液</text>
+<text x="64" y="282" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Diluent</text>
 </g>
-<g id="equipment-PA" data-kind="pump"><title>PA: 计量泵 A</title>
-<g transform="translate(216 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-PA" data-kind="pump"><title>PA: Metering Pump A</title>
+<g transform="translate(248 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-48 0H-24M24 0H48"/>
       <circle r="24" fill="#f5f6f6"/>
       <circle r="17" fill="#fff" stroke-width=".9"/>
       <path d="M-9 -11L13 0L-9 11Z" fill="#555b60" stroke-width="1"/>
       <path d="M-17 28H17L21 32H-21Z" fill="#d8dcde" stroke-width="1.2"/>
     </g>
-<text x="216" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">计量泵 A</text>
-<text x="216" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.8 mL/min</text>
+<text x="248" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Metering Pump A</text>
+<text x="248" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.8 mL/min</text>
 </g>
-<g id="equipment-PB" data-kind="pump"><title>PB: 计量泵 B</title>
-<g transform="translate(216 232)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-PB" data-kind="pump"><title>PB: Metering Pump B</title>
+<g transform="translate(248 232)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-48 0H-24M24 0H48"/>
       <circle r="24" fill="#f5f6f6"/>
       <circle r="17" fill="#fff" stroke-width=".9"/>
       <path d="M-9 -11L13 0L-9 11Z" fill="#555b60" stroke-width="1"/>
       <path d="M-17 28H17L21 32H-21Z" fill="#d8dcde" stroke-width="1.2"/>
     </g>
-<text x="216" y="282" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">计量泵 B</text>
-<text x="216" y="298" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.4 mL/min</text>
+<text x="248" y="282" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Metering Pump B</text>
+<text x="248" y="298" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">0.4 mL/min</text>
 </g>
-<g id="equipment-M" data-kind="mixer"><title>M: 混合点</title>
-<circle cx="376" cy="152" r="3.4" fill="#315b78"/>
-<text x="388" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">混合点</text>
+<g id="equipment-M" data-kind="mixer"><title>M: Mixer</title>
+<circle cx="424" cy="152" r="3.4" fill="#315b78"/>
+<text x="436" y="202" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">Mixer</text>
 </g>
-<g id="equipment-C" data-kind="coil"><title>C: 反应盘管</title>
-<g transform="translate(584 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-C" data-kind="coil"><title>C: Reaction Coil</title>
+<g transform="translate(640 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="-35" y="-26" width="70" height="52" rx="4" fill="#f5f6f7" stroke="#a7aaad" stroke-width="1.1"/>
       <rect x="-30" y="-21" width="60" height="42" rx="3" fill="#fff"/>
       <path d="M-48 0H-25V-10A5 5 0 0 1 -15 -10V10A5 5 0 0 0 -5 10V-10A5 5 0 0 1 5 -10V10A5 5 0 0 0 15 10V-10A5 5 0 0 1 25 -10V0H48" stroke-width="1.9"/>
       <path d="M-12 31Q-8 26 -4 31T4 31T12 31" stroke="#858c91" stroke-width="1"/>
     </g>
-<text x="584" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">反应盘管</text>
-<text x="584" y="218" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">6 mL</text>
+<text x="640" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Reaction Coil</text>
+<text x="640" y="218" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">6 mL</text>
 </g>
-<g id="equipment-BP" data-kind="bpr"><title>BP: 背压阀</title>
-<g transform="translate(800 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-BP" data-kind="bpr"><title>BP: Back-Pressure Regulator</title>
+<g transform="translate(992 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-48 0H-17 M17 0H48 M-17 -11L0 0L-17 11Z M17 -11L0 0L17 11Z" fill="#dfe2e3"/>
       <path d="M0 0V-12 M-15 -12H15 M-12 -12Q0 -27 12 -12" fill="#f1f2f3"/>
       <path d="M0 -20L-5 -24L5 -28L-5 -32L5 -36L0 -40M-10 -40H10" stroke-width="1.5"/>
     </g>
-<text x="800" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">背压阀</text>
-<text x="800" y="218" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">4 bar</text>
+<text x="992" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Back-Pressure Regulator</text>
+<text x="992" y="218" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">4 bar</text>
 </g>
-<g id="equipment-Z" data-kind="collector"><title>Z: 收集瓶</title>
-<g transform="translate(960 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-Z" data-kind="collector"><title>Z: Collection Flask</title>
+<g transform="translate(1216 152)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-19 -15 V25 Q-19 30 -12 30 H12 Q19 30 19 25 V-15" fill="#fff"/>
       <path d="M-16 8 Q0 13 16 8 V25 Q16 27 11 27 H-11 Q-16 27 -16 25Z" fill="#dcebf2" stroke="none"/>
       <path d="M-16 8Q0 13 16 8" stroke="#91b4c4" stroke-width="1"/>
       <path d="M-24 -15H24" stroke-width="1.7"/>
       <path d="M-48 0H-32V-35Q-32 -40 -27 -40H-5Q0 -40 0 -35V-6" stroke-width="1.7"/>
     </g>
-<text x="960" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">收集瓶</text>
+<text x="1216" y="202" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Collection Flask</text>
 </g>
 </g>
 </svg>

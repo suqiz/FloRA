@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1104" height="287" viewBox="-24 -87 1104 287" role="img" aria-label="光反应与流量反馈" data-generator="FloRA 0.3">
-<title>光反应与流量反馈</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="287" viewBox="-24 -87 1160 287" role="img" aria-label="Photoreactor with Flow Feedback" data-generator="FloRA 0.3">
+<title>Photoreactor with Flow Feedback</title>
 <desc>FloRA 0.3 process schematic. Visual reference: ITC ChemDraw Templates, Richard Ingham and Benjamin Deadman (2014), CC BY 4.0. No template files or artwork copied.</desc>
-<rect x="-24" y="-87" width="1104" height="287" fill="#fff"/>
+<rect x="-24" y="-87" width="1160" height="287" fill="#fff"/>
 <defs><marker id="arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#315b78"/></marker><marker id="signal-arrow" markerWidth="7" markerHeight="6" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6Z" fill="#6954a7"/></marker></defs>
 <g font-family="Inter, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
 <rect x="0" y="-67" width="4" height="24" rx="2" fill="#008576"/>
-<text x="15" y="-48" font-size="21" font-weight="700" text-anchor="start" fill="#172f46">光反应与流量反馈</text>
-<path d="M0 -30H1056" stroke="#dce5ed"/>
-<path d="M992 -55h30" stroke="#6954a7" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="1030" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">信号</text>
-<path d="M906 -55h30" stroke="#008576" stroke-width="2"/>
-<text x="944" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">回流</text>
-<path d="M820 -55h30" stroke="#315b78" stroke-width="2"/>
-<text x="858" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">物料</text>
+<text x="15" y="-48" font-size="21" font-weight="700" text-anchor="start" fill="#172f46">Photoreactor with Flow Feedback</text>
+<path d="M0 -30H1112" stroke="#dce5ed"/>
+<path d="M1030.96 -55h30" stroke="#6954a7" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1068.96" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">Signal</text>
+<path d="M921.08 -55h30" stroke="#008576" stroke-width="2"/>
+<text x="959.08" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">Recycle</text>
+<path d="M811.2 -55h30" stroke="#315b78" stroke-width="2"/>
+<text x="849.2" y="-51" font-size="12" font-weight="500" text-anchor="start" fill="#50677c">Process</text>
 <g id="stream-s1"><title>s1: F.out → M.in1</title><path d="M 104 72 L 216 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 104 72 L 216 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g id="stream-s2"><title>s2: M.out → R.in</title><path d="M 216 72 L 328 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 216 72 L 328 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s3"><title>s3: R.out → IR.in</title><path d="M 424 72 L 624 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 424 72 L 624 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s4"><title>s4: IR.out → S.in</title><path d="M 720 72 L 840 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 720 72 L 840 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g id="stream-s5"><title>s5: S.out1 → Z.in</title><path d="M 840 72 L 952 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 840 72 L 952 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
-<g id="stream-s6"><title>s6: S.out2 → M.in2</title><path d="M 840 72 L 840 170 Q 840 176 834 176 L 222 176 Q 216 176 216 170 L 216 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 840 72 L 840 170 Q 840 176 834 176 L 222 176 Q 216 176 216 170 L 216 72" fill="none" stroke="#008576" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polygon points="524,176 532,172.5 532,179.5" fill="#008576"/></g>
-<g class="signal"><title>FT ~&gt; F</title><path d="M 528 36 L 528 16 L 56 16 L 56 48" fill="none" stroke="#6954a7" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#signal-arrow)"/>
+<g id="stream-s3"><title>s3: R.out → IR.in</title><path d="M 424 72 L 648 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 424 72 L 648 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s4"><title>s4: IR.out → S.in</title><path d="M 744 72 L 864 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 744 72 L 864 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="stream-s5"><title>s5: S.out1 → Z.in</title><path d="M 864 72 L 992 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 864 72 L 992 72" fill="none" stroke="#315b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/></g>
+<g id="stream-s6"><title>s6: S.out2 → M.in2</title><path d="M 864 72 L 864 170 Q 864 176 858 176 L 222 176 Q 216 176 216 170 L 216 72" fill="none" stroke="#fff" stroke-width="5.4" stroke-linejoin="round"/><path d="M 864 72 L 864 170 Q 864 176 858 176 L 222 176 Q 216 176 216 170 L 216 72" fill="none" stroke="#008576" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polygon points="536,176 544,172.5 544,179.5" fill="#008576"/></g>
+<g class="signal"><title>FT ~&gt; F</title><path d="M 536 36 L 536 16 L 56 16 L 56 48" fill="none" stroke="#6954a7" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#signal-arrow)"/>
 </g>
-<text x="292" y="9" font-size="12" font-weight="400" text-anchor="middle" fill="#6954a7">流量反馈</text>
-<g id="probe-FT"><title>FT: flow</title><path d="M528 72L528 48" stroke="#6954a7" stroke-width="1.4"/><circle cx="528" cy="72" r="3" fill="#6954a7"/><circle cx="528" cy="48" r="12" fill="#f6f4ff" stroke="#6954a7" stroke-width="1.5"/><text x="528" y="52" font-size="11" font-weight="600" text-anchor="middle" fill="#6954a7">F</text></g>
-<rect x="469.597" y="150" width="116.805" height="19" rx="9.5" fill="#fff" stroke="#dce5e9" stroke-width=".7"/><text x="528" y="163" font-size="10.5" font-weight="500" text-anchor="middle" fill="#50677c">回流 | 0.5 mL/min</text>
-<g id="equipment-F" data-kind="syringe_feed"><title>F: 注射进料</title>
+<text x="296" y="9" font-size="12" font-weight="400" text-anchor="middle" fill="#6954a7">Flow Feedback</text>
+<g id="probe-FT"><title>FT: flow</title><path d="M536 72L536 48" stroke="#6954a7" stroke-width="1.4"/><circle cx="536" cy="72" r="3" fill="#6954a7"/><circle cx="536" cy="48" r="12" fill="#f6f4ff" stroke="#6954a7" stroke-width="1.5"/><text x="536" y="52" font-size="11" font-weight="600" text-anchor="middle" fill="#6954a7">F</text></g>
+<rect x="471.15" y="150" width="137.7" height="19" rx="9.5" fill="#fff" stroke="#dce5e9" stroke-width=".7"/><text x="540" y="163" font-size="10.5" font-weight="500" text-anchor="middle" fill="#50677c">Recycle | 0.5 mL/min</text>
+<g id="equipment-F" data-kind="syringe_feed"><title>F: Syringe Feed</title>
 <g transform="translate(56 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-38 -17H-30V17H-38Z" fill="#d8dcde"/>
       <path d="M-30 0H-16M-38 0H-30" stroke-width="1.9"/>
@@ -36,47 +36,47 @@
       <path d="M34 0H48"/>
       <path d="M-25 24H28" stroke="#9ca0a3"/>
     </g>
-<text x="56" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">注射进料</text>
+<text x="56" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Syringe Feed</text>
 <text x="56" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">1 mL/min</text>
 </g>
-<g id="equipment-M" data-kind="mixer"><title>M: 混合点</title>
+<g id="equipment-M" data-kind="mixer"><title>M: Mixer</title>
 <circle cx="216" cy="72" r="3.4" fill="#315b78"/>
-<text x="228" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">混合点</text>
+<text x="228" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">Mixer</text>
 </g>
-<g id="equipment-R" data-kind="photoreactor"><title>R: 光反应器</title>
+<g id="equipment-R" data-kind="photoreactor"><title>R: Photoreactor</title>
 <g transform="translate(376 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="-33" y="-25" width="66" height="50" rx="4" fill="#f1eef7" stroke="#aba4b7"/>
       <path d="M-48 0H-24V-7A6 6 0 0 1 -12 -7V7A6 6 0 0 0 0 7V-7A6 6 0 0 1 12 -7V7A6 6 0 0 0 24 7V0H48" stroke-width="1.8"/>
       <circle cx="0" cy="-33" r="5.5" fill="#f7f2d9" stroke="#7a6a4d" stroke-width="1"/>
       <path d="M0 -43V-40M-11 -35L-8 -34M11 -35L8 -34M-7 -41L-5 -39M7 -41L5 -39" stroke="#8d7957" stroke-width="1.3"/>
     </g>
-<text x="376" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">光反应器</text>
+<text x="376" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Photoreactor</text>
 <text x="376" y="138" font-size="12" font-weight="400" text-anchor="middle" fill="#50677c">3 mL · 450 nm</text>
 </g>
-<g id="equipment-IR" data-kind="flowir"><title>IR: 在线红外</title>
-<g transform="translate(672 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-IR" data-kind="flowir"><title>IR: In-line IR</title>
+<g transform="translate(696 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-48 0H-27M27 0H48"/>
       <rect x="-27" y="-22" width="54" height="44" rx="3" fill="#f2f3f4"/>
       <rect x="-19" y="-15" width="38" height="23" rx="1" fill="#fff"/>
       <path d="M-15 -4H-9L-6 -11L-2 5L3 -8L7 1L12 -4H15" stroke="#566a75" stroke-width="1.3"/>
       <path d="M-16 15H-4M4 15H16" stroke="#91979b" stroke-width="2"/>
     </g>
-<text x="672" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">在线红外</text>
+<text x="696" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">In-line IR</text>
 </g>
-<g id="equipment-S" data-kind="splitter"><title>S: 分流</title>
-<circle cx="840" cy="72" r="3.4" fill="#315b78"/>
-<text x="852" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">分流</text>
-<text x="852" y="138" font-size="12" font-weight="400" text-anchor="start" fill="#50677c">2:1</text>
+<g id="equipment-S" data-kind="splitter"><title>S: Splitter</title>
+<circle cx="864" cy="72" r="3.4" fill="#315b78"/>
+<text x="876" y="122" font-size="14" font-weight="600" text-anchor="start" fill="#172f46">Splitter</text>
+<text x="876" y="138" font-size="12" font-weight="400" text-anchor="start" fill="#50677c">2:1</text>
 </g>
-<g id="equipment-Z" data-kind="collector"><title>Z: 样品收集</title>
-<g transform="translate(1000 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g id="equipment-Z" data-kind="collector"><title>Z: Sample Collector</title>
+<g transform="translate(1040 72)" fill="none" stroke="#172f46" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-19 -15 V25 Q-19 30 -12 30 H12 Q19 30 19 25 V-15" fill="#fff"/>
       <path d="M-16 8 Q0 13 16 8 V25 Q16 27 11 27 H-11 Q-16 27 -16 25Z" fill="#dcebf2" stroke="none"/>
       <path d="M-16 8Q0 13 16 8" stroke="#91b4c4" stroke-width="1"/>
       <path d="M-24 -15H24" stroke-width="1.7"/>
       <path d="M-48 0H-32V-35Q-32 -40 -27 -40H-5Q0 -40 0 -35V-6" stroke-width="1.7"/>
     </g>
-<text x="1000" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">样品收集</text>
+<text x="1040" y="122" font-size="14" font-weight="600" text-anchor="middle" fill="#172f46">Sample Collector</text>
 </g>
 </g>
 </svg>

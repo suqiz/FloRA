@@ -1,15 +1,15 @@
 flora 0.3;
-process "光反应与流量反馈" {
-  syringe_feed F(label="注射进料", flow=1 mL/min);
-  mixer M(label="混合点");
-  photoreactor R(label="光反应器", volume=3 mL, wavelength=450 nm);
-  flowir IR(label="在线红外");
-  splitter S(label="分流", ratio="2:1");
-  collector Z(label="样品收集");
+process "Photoreactor with Flow Feedback" {
+  syringe_feed F(label="Syringe Feed", flow=1 mL/min);
+  mixer M(label="Mixer");
+  photoreactor R(label="Photoreactor", volume=3 mL, wavelength=450 nm);
+  flowir IR(label="In-line IR");
+  splitter S(label="Splitter", ratio="2:1");
+  collector Z(label="Sample Collector");
 
   F -> M -> R -> IR -> S;
   S.out1 -> Z;
-  S.out2 -> M (recycle=true, flow=0.5 mL/min, label="回流");
+  S.out2 -> M (recycle=true, flow=0.5 mL/min, label="Recycle");
   probe flow FT on R;
-  FT ~> F (label="流量反馈");
+  FT ~> F (label="Flow Feedback");
 }
