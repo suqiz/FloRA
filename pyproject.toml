@@ -3,14 +3,14 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "flora-flow"
+name = "flora"
 version = "0.3.0"
-description = "Declarative flow-chemistry process schematic compiler"
+description = "A declarative language for describing, checking, and visualizing continuous flow (reaction) setups."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
-keywords = ["flow-chemistry", "process-diagram", "svg", "dsl"]
+keywords = ["flow-chemistry", "process-schematic", "svg", "dsl"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Scientific/Engineering :: Chemistry",
