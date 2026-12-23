@@ -1,6 +1,6 @@
 # FloRA — Flow Reaction Architecture
 
-Introduction
+## Introduction
 
 **FloRA** (Flow Reaction Architecture) is a domain-specific language and compiler for describing flow chemistry setups and automatically generating their schematics.
 
