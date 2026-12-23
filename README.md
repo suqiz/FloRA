@@ -1,8 +1,14 @@
 # FloRA — Flow Reaction Architecture
 
-**FloRA** turns a plain-text description of a continuous flow reaction process into a vector schematic. Describe the equipment and connections in a `.flora` file. FloRA lays out the equipment, routes the tubings and checks the process for selected common mistakes.
+Introduction
 
-The same file gives you a CSV equipment list, a JSON model and a report with stream flows and reactor residence times. Keep it alongside your experiments in version control to track changes to the process.
+**FloRA** (Flow Reaction Architecture) is a domain-specific language and compiler for describing flow chemistry setups and automatically generating their schematics.
+
+Flow chemistry setups are commonly communicated through manually drawn schematics. Although effective, these drawings can be time-consuming to maintain and prone to inconsistencies, particularly as systems grow in complexity or undergo frequent modifications.
+
+FloRA introduces a *Flow Chemistry as Code* approach, allowing researchers to describe experimental setups using a concise language that is both human- and machine-readable. Components such as pumps, mixers, reactors, separators, and analytical instruments are declared in a plain-text *.flora* file and linked through explicit material connections. From this description, FloRA lays out the equipment, routes the tubing, produces a vector schematic, and checks the process for a range of common errors.
+
+From the same file, FloRA also generates a CSV equipment list, a JSON model, and a report of stream flow rates and reactor residence times. Keeping the file in version control alongside experimental records makes it easy to track changes to the process.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Command line](#command-line) · [Python API](#python-api) · [Language reference](#language-reference) · [Checks and limits](#checks-and-limits)
 
